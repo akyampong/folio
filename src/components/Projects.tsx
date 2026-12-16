@@ -15,6 +15,10 @@ interface ProjectsProps {
 
 export const Projects = ({ limit }: ProjectsProps = {}) => {
   const displayProjects = limit ? projects.slice(0, limit) : projects;
+  if (displayProjects.length === 0) {
+    return <Paragraph>New projects are coming soon.</Paragraph>;
+  }
+
   return (
     <div>
       <div className='grid grid-cols-1  gap-10'>
