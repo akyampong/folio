@@ -1,8 +1,59 @@
 import type { Project } from '@/types/projects';
+import kredentic from '../../public/images/kredentic-lab.jpg';
+import kredenticResearch from '../../public/images/kredentic-research.jpg';
+import blindbuy from '../../public/images/blindbuy.jpg';
+import blindbuyResearch from '../../public/images/blindbuy-research.jpg';
 import shonen from '../../public/images/shonen.png';
 import shonen2 from '../../public/images/shonen2.png';
 
 export const projects: Project[] = [
+  {
+    href: 'https://www.kredentic.com/',
+    title: 'Kredentic',
+    description:
+      'An enterprise AI/ML lab I co-founded. We use local data to teach models to extract information from documents, match records and make forecasts.',
+    thumbnail: kredentic,
+    images: [kredentic, kredenticResearch],
+    stack: ['Applied AI', 'Machine Learning'],
+    slug: 'kredentic',
+    content: (
+      <div>
+        <p>
+          A field sheet and a ledger can describe the same transaction in very
+          different ways. At Kredentic, we start with the records people use
+          every day and the questions they need those records to answer.
+        </p>
+        <p>
+          We prepare the data, test models against the task and integrate the
+          results into the software and approval steps teams already use.
+        </p>
+      </div>
+    ),
+  },
+  {
+    href: 'https://blindbuy.fun/',
+    title: 'Blindbuy',
+    description:
+      'A Chrome extension that traces a token’s story back to its source and compares launch times across tokens with the same name.',
+    thumbnail: blindbuy,
+    images: [blindbuy, blindbuyResearch],
+    stack: ['Chrome Extension', 'Token Research'],
+    slug: 'blindbuy',
+    content: (
+      <div>
+        <p>
+          Two tokens can share a name and point to the same post on X. Which
+          launched first, and how long after the post appeared?
+        </p>
+        <p>
+          Blindbuy puts the original post or web page beside the launch
+          timeline. Readers can check the source, see who appears in the
+          story and compare launches without leaving pump.fun, GMGN,
+          fomo.family or Axiom.
+        </p>
+      </div>
+    ),
+  },
   {
     href: 'https://shonenpump.online',
     title: 'Shonen Pump',
