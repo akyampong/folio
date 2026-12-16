@@ -3,7 +3,7 @@ import { TbBrandDribbbleFilled } from 'react-icons/tb';
 
 export const socials = [
   {
-    href: 'https://github.com/niftydrew',
+    href: 'https://github.com/akyampong',
     label: 'Github',
     icon: RiGithubFill,
     height: 4,
