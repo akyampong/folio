@@ -4,8 +4,6 @@ import kelvin from '../../public/images/kelvin.png';
 import kelvin2 from '../../public/images/kelvin2.png';
 import shonen from '../../public/images/shonen.png';
 import shonen2 from '../../public/images/shonen2.png';
-import polysimplr from '../../public/images/polysimplr-dark.png';
-import polysimplr2 from '../../public/images/polysimplr-light.png';
 import kredentic from '../../public/images/kredentic.png';
 import kredentic2 from '../../public/images/kredentic2.png';
 
@@ -46,47 +44,6 @@ export const projects = [
           Next.js dashboard tracks every incident through a defined lifecycle
           from detection to takedown, with Supabase Realtime keeping the UI
           current without polling.
-        </p>
-      </div>
-    ),
-  },
-  {
-    href: 'https://www.polysimplr.com',
-    title: 'Polysimplr',
-    description:
-      'Full-stack web app layered on top of Polymarket that makes prediction markets usable for people outside of crypto. AI chat assistant, live event browsing, and watchlists. 1,184 users, zero paid acquisition.',
-    thumbnail: polysimplr,
-    images: [polysimplr, polysimplr2],
-    stack: [
-      'Next.js 15',
-      'NestJS',
-      'PostgreSQL',
-      'Redis',
-      'OpenAI',
-      'Privy',
-      'TypeScript',
-      'Docker',
-    ],
-    slug: 'polysimplr',
-    content: (
-      <div>
-        <p>
-          Polymarket has great data but assumes you already know what an
-          orderbook is. Polysimplr sits on top of it and removes that
-          assumption. Users can browse live events, save a watchlist, and ask
-          plain-language questions about any market in a chat panel. The AI
-          pulls fresh search results via Tavily before each response so answers
-          reflect what happened today, not training data. The platform has 544
-          registered users with no paid acquisition.
-        </p>
-        <p>
-          The backend is a modular NestJS API backed by PostgreSQL and Redis.
-          The watchlist service batches all event ID lookups into a single Redis
-          pipeline call so loading a full watchlist never becomes an N+1
-          problem. Auth runs through Privy, which auto-provisions wallets for
-          users who do not have one, so no one hits a MetaMask wall just to
-          browse markets. AI responses stream to the browser over Server-Sent
-          Events with follow-up questions generated via function calling.
         </p>
       </div>
     ),
