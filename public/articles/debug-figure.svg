@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="304" viewBox="0 0 720 304" role="img">
+<title>Two successful requests miss one deadline</title>
+<rect width="720" height="304" rx="18" fill="#f6f3eb"/>
+<g font-family="Arial, sans-serif" fill="#1e3434" font-size="23">
+<text x="40" y="46" font-weight="bold">Two calls sharing a one-second budget</text>
+<rect x="40" y="108" width="320" height="52" rx="7" fill="#286056"/>
+<rect x="360" y="169" width="320" height="52" rx="7" fill="#b84527"/>
+<text x="60" y="142" fill="white">Profile · 800 ms</text>
+<text x="470" y="203" fill="white">Orders · 800 ms</text>
+<path d="M440 95V242" stroke="#172629" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="440" y="86" text-anchor="middle">Deadline · 1,000 ms</text>
+<path d="M40 240H680" stroke="#1e3434" stroke-width="2"/>
+<text x="40" y="276">0</text><text x="360" y="276" text-anchor="middle">800 ms</text><text x="680" y="276" text-anchor="end">1,600 ms</text>
+</g></svg>

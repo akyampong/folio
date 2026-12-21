@@ -12,6 +12,7 @@ export async function getAllBlogs() {
     .filter(Boolean);
 
   return blogs.sort((a: any, b: any) => {
-    return new Date(b.date).getTime() - new Date(a.date).getTime();
+    const byDate = new Date(b.date).getTime() - new Date(a.date).getTime();
+    return byDate || Number(a.order ?? 99) - Number(b.order ?? 99);
   });
 }

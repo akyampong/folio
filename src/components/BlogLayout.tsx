@@ -3,7 +3,7 @@ import { formatDate } from "../../lib/formatDate";
 import { Container } from "./Container";
 import { Heading } from "./Heading";
 import Link from "next/link";
-import { Paragraph } from "./Paragraph";
+
 
 function ArrowLeftIcon(props: any) {
   return (
@@ -35,26 +35,25 @@ export function BlogLayout({
             <ArrowLeftIcon className="h-4 w-4 stroke-zinc-500 dark:stroke-zinc-400 transition group-hover:stroke-zinc-700 dark:group-hover:stroke-zinc-300" />
           </Link>
 
-          <Heading className=" py-4">{meta.title}</Heading>
-          <time
-            dateTime={meta.date}
-            className="flex items-center text-base text-zinc-400 "
-          >
-            <Paragraph className="text-zinc-700 dark:text-zinc-300">
-              {formatDate(meta.date)}
-            </Paragraph>
-          </time>
-          <div className="w-full mt-4 aspect-w-16 aspect-h-10 bg-gray-100 dark:bg-neutral-800 rounded-lg overflow-hidden xl:aspect-w-16 xl:aspect-h-10 relative">
-            <Image
-              src={meta.image}
-              alt="thumbnail"
-              height="800"
-              width="800"
-              className={`object-cover object-left-top w-full max-h-96`}
-            />
+          <Heading className="py-4 text-3xl leading-tight">{meta.title}</Heading>
+          <p className="mb-5 text-lg text-neutral-600 dark:text-neutral-300">{meta.description}</p>
+          <div className="flex flex-wrap gap-x-3 text-sm text-neutral-600 dark:text-neutral-300">
+            <span>Andrew Akyampong</span>
+            <time dateTime={meta.date}>{formatDate(meta.date)}</time>
           </div>
+          <Image
+            src={meta.image}
+            alt=""
+            height={900}
+            width={1600}
+            priority
+            sizes="(min-width: 1024px) 816px, 100vw"
+            className="mt-6 w-full rounded-lg"
+          />
         </header>
-        <div className="mt-8">{children}</div>
+        <div className="mx-auto mt-10 max-w-[68ch] [&_img]:w-full [&_img]:mt-8 [&_img]:rounded-lg [&_p:has(>em:only-child)]:text-sm [&_p:has(>em:only-child)]:leading-6">
+          {children}
+        </div>
       </article>
     </Container>
   );

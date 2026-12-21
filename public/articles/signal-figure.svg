@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="375" viewBox="0 0 720 375" role="img">
+<title>How the researchers tested for an effect</title>
+<rect width="720" height="375" rx="18" fill="#f6f3eb"/>
+<g font-family="Arial, sans-serif" fill="#1e3434" font-size="24">
+<text x="32" y="48" font-weight="bold">How the researchers tested for an effect</text>
+<path d="M52 95V242" stroke="#945037" stroke-width="3"/>
+<g fill="#945037"><circle cx="52" cy="95" r="9"/><circle cx="52" cy="165" r="9"/><circle cx="52" cy="235" r="9"/></g>
+<text x="80" y="104">Find a pattern in stories about an emotion.</text>
+<text x="80" y="174">Track that pattern during a coding task.</text>
+<text x="80" y="244">Steer the model and count shortcuts.</text>
+<g font-size="22" font-weight="bold" text-anchor="middle">
+<rect x="28" y="278" width="326" height="65" rx="10" fill="#eed7c9"/>
+<rect x="366" y="278" width="326" height="65" rx="10" fill="#d7e5d7"/>
+<text x="191" y="318">Desperation ↑ shortcuts</text><text x="529" y="318">Calm ↓ shortcuts</text></g>
+</g></svg>

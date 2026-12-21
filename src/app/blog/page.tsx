@@ -5,18 +5,15 @@ import { getAllBlogs } from "../../../lib/getAllBlogs";
 import { Blogs } from "@/components/Blogs";
 import { Metadata } from "next";
 
+const title = "Articles | Andrew Akyampong";
+const description =
+  "Research essays on AI safety, mathematics, machine learning and the changing work of software engineers.";
+
 export const metadata: Metadata = {
-  title: "Blog | Akyampong",
-  description:
-    "Thoughts and insights on web development, design, and technology by Andrew Akyampong. Designer & Developer with 8+ years experience.",
-  openGraph: {
-    title: "Blog | Akyampong",
-    description: "Thoughts and insights on web development, design, and technology by Andrew Akyampong.",
-  },
-  twitter: {
-    title: "Blog | Akyampong",
-    description: "Thoughts and insights on web development, design, and technology by Andrew Akyampong.",
-  },
+  title,
+  description,
+  openGraph: { title, description },
+  twitter: { title, description },
 };
 
 export default async function Blog() {
@@ -24,11 +21,8 @@ export default async function Blog() {
 
   return (
     <Container>
-      <Heading className="mb-4">I write about technology</Heading>
-      <Paragraph className="mb-10">
-        Articles about web development, design, and technology. I share my
-        knowledge and insights on various topics, from front-end development to user experience, crypto, and AI.
-      </Paragraph>
+      <Heading className="mb-4">Articles</Heading>
+      <Paragraph className="mb-10">{description}</Paragraph>
       <Blogs blogs={blogs as any} />
     </Container>
   );

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="381" viewBox="0 0 720 381" role="img">
+<title>Mean score on readers’ preferences</title>
+<rect width="720" height="381" rx="18" fill="#f6f3eb"/>
+<g font-family="Arial, sans-serif" fill="#1e3434" font-size="24">
+<text x="32" y="48" font-weight="bold">Mean score on readers’ preferences</text>
+<text x="32" y="104">Best allocation using readers’ rankings</text>
+<text x="688" y="104" text-anchor="end" font-weight="bold">0.89</text>
+<rect x="32" y="118" width="656" height="16" fill="#dfded4"/>
+<rect x="32" y="118" width="583.84" height="16" fill="#286056"/>
+<text x="32" y="188">Best allocation using Claude’s rankings</text>
+<text x="688" y="188" text-anchor="end" font-weight="bold">0.6</text>
+<rect x="32" y="202" width="656" height="16" fill="#dfded4"/>
+<rect x="32" y="202" width="393.60" height="16" fill="#286056"/>
+<text x="32" y="272">Negotiated trades using Claude’s rankings</text>
+<text x="688" y="272" text-anchor="end" font-weight="bold">0.55</text>
+<rect x="32" y="286" width="656" height="16" fill="#dfded4"/>
+<rect x="32" y="286" width="360.80" height="16" fill="#be502d"/>
+<text x="32" y="355" font-size="21">0</text><text x="688" y="355" text-anchor="end" font-size="21">1</text>
+</g></svg>
