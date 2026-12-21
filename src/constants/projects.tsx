@@ -1,4 +1,6 @@
 import type { Project } from '@/types/projects';
+import phfi from '../../public/images/phfi.jpg';
+import phfiWatch from '../../public/images/phfi-watch.jpg';
 import kredentic from '../../public/images/kredentic-lab.jpg';
 import kredenticResearch from '../../public/images/kredentic-research.jpg';
 import blindbuy from '../../public/images/blindbuy.jpg';
@@ -7,6 +9,31 @@ import shonen from '../../public/images/shonen.png';
 import shonen2 from '../../public/images/shonen2.png';
 
 export const projects: Project[] = [
+  {
+    href: 'https://www.phfint.com/',
+    title: 'PHFI',
+    description:
+      'An online home for Purpose House Fellowship International where members can join live meetings, catch up on recorded messages and read articles on faith.',
+    thumbnail: phfi,
+    images: [phfi, phfiWatch],
+    stack: ['Next.js', 'TypeScript', 'Tailwind CSS'],
+    slug: 'phfi',
+    content: (
+      <div>
+        <p>
+          The fellowship meets online every Tuesday and Thursday. Visitors
+          can check the next meeting time, add the schedule to their calendar
+          or send a prayer request from the homepage.
+        </p>
+        <p>
+          Between meetings, the Watch archive pairs each recording with a
+          summary and a running time. Members can pick a short devotional
+          or settle in for a longer teaching, then explore related topics
+          in the reading library.
+        </p>
+      </div>
+    ),
+  },
   {
     href: 'https://www.kredentic.com/',
     title: 'Kredentic',
