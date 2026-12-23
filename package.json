@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "node scripts/images.mjs && next dev",
+    "build": "node scripts/images.mjs && next build",
     "start": "next start",
     "lint": "next lint"
   },
@@ -45,5 +45,8 @@
     "tailwindcss": "3.3.3",
     "tailwindcss-animate": "^1.0.7",
     "typescript": "^5.7.0"
+  },
+  "devDependencies": {
+    "sharp": "0.34.5"
   }
 }

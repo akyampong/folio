@@ -70,3 +70,7 @@ credentials.json
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Build-time image variants
+/public/resized/
+/lib/image-variants.json

@@ -2,8 +2,19 @@
 
 import type { ImageLoaderProps } from "next/image";
 
-// Unsplash can resize at the source. Serve pre-encoded assets and thumbnails directly.
+import manifest from "./image-variants.json";
+
+const variants: Record<string, Record<string, string>> = manifest;
+
 export default function imageLoader({ src, width, quality }: ImageLoaderProps) {
+  // Static Next imports include a content hash between the name and extension.
+  const key = src.replace(/^\/_next\/static\/media\/(.+)\.[a-f0-9]+\.(\w+)$/, "/images/$1.$2");
+  const sizes = variants[key];
+  if (sizes) {
+    const match = Object.keys(sizes).find((size) => Number(size) >= width);
+    return match ? sizes[match] : src;
+  }
+
   if (!src.startsWith("https://images.unsplash.com/photo-")) return src;
 
   const url = new URL(src);

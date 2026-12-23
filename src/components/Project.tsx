@@ -32,6 +32,7 @@ export const SingleProject = ({ project, hasCaseStudy }: { project: Project; has
       >
         <Image
           src={activeImage}
+          sizes='(min-width: 1024px) 816px, 95vw'
           alt='thumbnail'
           height='1000'
           width='1000'
@@ -47,6 +48,7 @@ export const SingleProject = ({ project, hasCaseStudy }: { project: Project; has
           >
             <Image
               src={image}
+              sizes='(min-width: 768px) 240px, 64px'
               alt='project thumbnail'
               height='1000'
               width='1000'
