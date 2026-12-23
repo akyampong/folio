@@ -4,6 +4,8 @@ import remarkGfm from 'remark-gfm';
 
 const nextConfig = {
   images: {
+    loader: 'custom',
+    loaderFile: './lib/image-loader.ts',
     remotePatterns: [
       {
         protocol: 'https',
